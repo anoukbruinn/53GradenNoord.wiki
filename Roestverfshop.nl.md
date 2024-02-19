@@ -62,3 +62,6 @@ De website is gebouwd met html en javascript een css framework. Het CSS framewor
 ``` 
 
 Hier is ook te zien dat ik zelf nog handmatig de kleuren en lettertypes heb toegevoegd. Dit heb ik gedaan zodat ik makkelijk deze kleuren kan gebruiken. Als ik bijvoorbeeld de tekst oranje wil hebben hoef ik alleen maar ```text-primary``` toe te voegen in mijn class in plaats van ```text-[#EE6E00]```
+
+## Testen 
+
